@@ -1,0 +1,1879 @@
+2026-03-01 19:33:43,328 - INFO - Creating keyboard...
+2026-03-01 19:33:43,920 - INFO - Start polling
+2026-03-01 19:33:44,214 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-01 19:33:48,325 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:33:48,325 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 19:33:53,863 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:33:53,863 - WARNING - Sleep for 1.320419 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 19:34:00,246 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:00,246 - WARNING - Sleep for 1.951073 seconds and try again... (tryings = 2, bot id = 8396145782)
+2026-03-01 19:34:07,958 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:07,959 - WARNING - Sleep for 2.483134 seconds and try again... (tryings = 3, bot id = 8396145782)
+2026-03-01 19:34:13,728 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:13,728 - WARNING - Sleep for 3.234255 seconds and try again... (tryings = 4, bot id = 8396145782)
+2026-03-01 19:34:21,124 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:21,124 - WARNING - Sleep for 4.277803 seconds and try again... (tryings = 5, bot id = 8396145782)
+2026-03-01 19:34:30,526 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:30,526 - WARNING - Sleep for 4.827037 seconds and try again... (tryings = 6, bot id = 8396145782)
+2026-03-01 19:34:40,466 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:40,466 - WARNING - Sleep for 4.859908 seconds and try again... (tryings = 7, bot id = 8396145782)
+2026-03-01 19:34:50,720 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:34:50,720 - WARNING - Sleep for 4.916487 seconds and try again... (tryings = 8, bot id = 8396145782)
+2026-03-01 19:35:00,732 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:35:00,733 - WARNING - Sleep for 5.026046 seconds and try again... (tryings = 9, bot id = 8396145782)
+2026-03-01 19:35:10,722 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:35:10,723 - WARNING - Sleep for 5.031686 seconds and try again... (tryings = 10, bot id = 8396145782)
+2026-03-01 19:35:20,828 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:35:20,828 - WARNING - Sleep for 5.019151 seconds and try again... (tryings = 11, bot id = 8396145782)
+2026-03-01 19:35:31,070 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:35:31,070 - WARNING - Sleep for 5.006318 seconds and try again... (tryings = 12, bot id = 8396145782)
+2026-03-01 19:35:41,271 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:35:41,272 - WARNING - Sleep for 5.147892 seconds and try again... (tryings = 13, bot id = 8396145782)
+2026-03-01 19:35:51,537 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:35:51,537 - WARNING - Sleep for 5.005461 seconds and try again... (tryings = 14, bot id = 8396145782)
+2026-03-01 19:36:01,450 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:36:01,450 - WARNING - Sleep for 5.032870 seconds and try again... (tryings = 15, bot id = 8396145782)
+2026-03-01 19:36:11,483 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:36:11,483 - WARNING - Sleep for 4.996044 seconds and try again... (tryings = 16, bot id = 8396145782)
+2026-03-01 19:36:21,544 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:36:21,544 - WARNING - Sleep for 4.971941 seconds and try again... (tryings = 17, bot id = 8396145782)
+2026-03-01 19:36:31,352 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:36:31,352 - WARNING - Sleep for 5.025646 seconds and try again... (tryings = 18, bot id = 8396145782)
+2026-03-01 19:36:41,398 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:36:41,398 - WARNING - Sleep for 4.932397 seconds and try again... (tryings = 19, bot id = 8396145782)
+2026-03-01 19:36:51,398 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:36:51,398 - WARNING - Sleep for 4.884130 seconds and try again... (tryings = 20, bot id = 8396145782)
+2026-03-01 19:37:01,283 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:37:01,284 - WARNING - Sleep for 5.085200 seconds and try again... (tryings = 21, bot id = 8396145782)
+2026-03-01 19:37:11,816 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:37:11,816 - WARNING - Sleep for 5.052448 seconds and try again... (tryings = 22, bot id = 8396145782)
+2026-03-01 19:37:21,988 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:37:21,988 - WARNING - Sleep for 4.970282 seconds and try again... (tryings = 23, bot id = 8396145782)
+2026-03-01 19:37:32,089 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:37:32,089 - WARNING - Sleep for 5.025689 seconds and try again... (tryings = 24, bot id = 8396145782)
+2026-03-01 19:37:42,110 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:37:42,110 - WARNING - Sleep for 5.056881 seconds and try again... (tryings = 25, bot id = 8396145782)
+2026-03-01 19:37:52,349 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:37:52,349 - WARNING - Sleep for 4.996342 seconds and try again... (tryings = 26, bot id = 8396145782)
+2026-03-01 19:38:02,530 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:38:02,530 - WARNING - Sleep for 4.855615 seconds and try again... (tryings = 27, bot id = 8396145782)
+2026-03-01 19:38:12,563 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:38:12,563 - WARNING - Sleep for 5.072496 seconds and try again... (tryings = 28, bot id = 8396145782)
+2026-03-01 19:38:22,728 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:38:22,728 - WARNING - Sleep for 5.030252 seconds and try again... (tryings = 29, bot id = 8396145782)
+2026-03-01 19:38:32,976 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:38:32,976 - WARNING - Sleep for 5.025257 seconds and try again... (tryings = 30, bot id = 8396145782)
+2026-03-01 19:38:43,070 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:38:43,070 - WARNING - Sleep for 5.172596 seconds and try again... (tryings = 31, bot id = 8396145782)
+2026-03-01 19:38:53,288 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:38:53,288 - WARNING - Sleep for 4.948647 seconds and try again... (tryings = 32, bot id = 8396145782)
+2026-03-01 19:39:03,235 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:39:03,235 - WARNING - Sleep for 5.092182 seconds and try again... (tryings = 33, bot id = 8396145782)
+2026-03-01 19:39:13,495 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:39:13,495 - WARNING - Sleep for 5.057089 seconds and try again... (tryings = 34, bot id = 8396145782)
+2026-03-01 19:39:23,747 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:39:23,747 - WARNING - Sleep for 5.158254 seconds and try again... (tryings = 35, bot id = 8396145782)
+2026-03-01 19:39:34,101 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:39:34,101 - WARNING - Sleep for 4.908423 seconds and try again... (tryings = 36, bot id = 8396145782)
+2026-03-01 19:39:44,082 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:39:44,083 - WARNING - Sleep for 4.993676 seconds and try again... (tryings = 37, bot id = 8396145782)
+2026-03-01 19:39:53,967 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:39:53,967 - WARNING - Sleep for 5.058184 seconds and try again... (tryings = 38, bot id = 8396145782)
+2026-03-01 19:40:03,931 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:40:03,931 - WARNING - Sleep for 4.993751 seconds and try again... (tryings = 39, bot id = 8396145782)
+2026-03-01 19:40:14,163 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:40:14,164 - WARNING - Sleep for 4.776086 seconds and try again... (tryings = 40, bot id = 8396145782)
+2026-03-01 19:40:24,001 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:40:24,001 - WARNING - Sleep for 4.977710 seconds and try again... (tryings = 41, bot id = 8396145782)
+2026-03-01 19:40:34,132 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:40:34,132 - WARNING - Sleep for 5.071466 seconds and try again... (tryings = 42, bot id = 8396145782)
+2026-03-01 19:40:44,489 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:40:44,489 - WARNING - Sleep for 4.934456 seconds and try again... (tryings = 43, bot id = 8396145782)
+2026-03-01 19:40:54,569 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:40:54,569 - WARNING - Sleep for 4.888793 seconds and try again... (tryings = 44, bot id = 8396145782)
+2026-03-01 19:41:04,616 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:41:04,616 - WARNING - Sleep for 4.916767 seconds and try again... (tryings = 45, bot id = 8396145782)
+2026-03-01 19:41:14,683 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:41:14,683 - WARNING - Sleep for 4.957503 seconds and try again... (tryings = 46, bot id = 8396145782)
+2026-03-01 19:41:24,822 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:41:24,823 - WARNING - Sleep for 4.953159 seconds and try again... (tryings = 47, bot id = 8396145782)
+2026-03-01 19:41:35,035 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:41:35,036 - WARNING - Sleep for 4.885717 seconds and try again... (tryings = 48, bot id = 8396145782)
+2026-03-01 19:41:44,943 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:41:44,944 - WARNING - Sleep for 4.965008 seconds and try again... (tryings = 49, bot id = 8396145782)
+2026-03-01 19:41:55,094 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:41:55,095 - WARNING - Sleep for 5.091216 seconds and try again... (tryings = 50, bot id = 8396145782)
+2026-03-01 19:42:05,308 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:42:05,308 - WARNING - Sleep for 5.014653 seconds and try again... (tryings = 51, bot id = 8396145782)
+2026-03-01 19:42:15,110 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:42:15,110 - WARNING - Sleep for 4.994450 seconds and try again... (tryings = 52, bot id = 8396145782)
+2026-03-01 19:42:25,341 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:42:25,342 - WARNING - Sleep for 5.166066 seconds and try again... (tryings = 53, bot id = 8396145782)
+2026-03-01 19:42:35,617 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:42:35,618 - WARNING - Sleep for 5.045809 seconds and try again... (tryings = 54, bot id = 8396145782)
+2026-03-01 19:42:45,819 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:42:45,819 - WARNING - Sleep for 4.979059 seconds and try again... (tryings = 55, bot id = 8396145782)
+2026-03-01 19:42:55,976 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:42:55,976 - WARNING - Sleep for 5.073802 seconds and try again... (tryings = 56, bot id = 8396145782)
+2026-03-01 19:43:06,272 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:43:06,273 - WARNING - Sleep for 4.979854 seconds and try again... (tryings = 57, bot id = 8396145782)
+2026-03-01 19:43:16,367 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:43:16,367 - WARNING - Sleep for 5.128582 seconds and try again... (tryings = 58, bot id = 8396145782)
+2026-03-01 19:43:26,495 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:43:26,495 - WARNING - Sleep for 5.037217 seconds and try again... (tryings = 59, bot id = 8396145782)
+2026-03-01 19:43:36,575 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:43:36,575 - WARNING - Sleep for 4.828348 seconds and try again... (tryings = 60, bot id = 8396145782)
+2026-03-01 19:43:46,448 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:43:46,448 - WARNING - Sleep for 5.063874 seconds and try again... (tryings = 61, bot id = 8396145782)
+2026-03-01 19:43:56,509 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:43:56,509 - WARNING - Sleep for 5.035781 seconds and try again... (tryings = 62, bot id = 8396145782)
+2026-03-01 19:44:06,692 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:44:06,692 - WARNING - Sleep for 4.851409 seconds and try again... (tryings = 63, bot id = 8396145782)
+2026-03-01 19:44:16,548 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:44:16,549 - WARNING - Sleep for 4.865820 seconds and try again... (tryings = 64, bot id = 8396145782)
+2026-03-01 19:44:26,505 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:44:26,506 - WARNING - Sleep for 5.031150 seconds and try again... (tryings = 65, bot id = 8396145782)
+2026-03-01 19:44:36,593 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:44:36,593 - WARNING - Sleep for 5.130382 seconds and try again... (tryings = 66, bot id = 8396145782)
+2026-03-01 19:44:46,836 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:44:46,836 - WARNING - Sleep for 4.996814 seconds and try again... (tryings = 67, bot id = 8396145782)
+2026-03-01 19:44:56,937 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:44:56,938 - WARNING - Sleep for 4.881716 seconds and try again... (tryings = 68, bot id = 8396145782)
+2026-03-01 19:45:06,949 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:45:06,949 - WARNING - Sleep for 5.039959 seconds and try again... (tryings = 69, bot id = 8396145782)
+2026-03-01 19:45:17,129 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:45:17,130 - WARNING - Sleep for 5.089517 seconds and try again... (tryings = 70, bot id = 8396145782)
+2026-03-01 19:45:27,280 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:45:27,280 - WARNING - Sleep for 4.883932 seconds and try again... (tryings = 71, bot id = 8396145782)
+2026-03-01 19:45:37,136 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:45:37,137 - WARNING - Sleep for 4.916301 seconds and try again... (tryings = 72, bot id = 8396145782)
+2026-03-01 19:45:47,196 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:45:47,196 - WARNING - Sleep for 5.062166 seconds and try again... (tryings = 73, bot id = 8396145782)
+2026-03-01 19:45:57,385 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:45:57,385 - WARNING - Sleep for 5.203952 seconds and try again... (tryings = 74, bot id = 8396145782)
+2026-03-01 19:46:07,719 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:46:07,719 - WARNING - Sleep for 5.039153 seconds and try again... (tryings = 75, bot id = 8396145782)
+2026-03-01 19:46:17,826 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:46:17,826 - WARNING - Sleep for 5.052804 seconds and try again... (tryings = 76, bot id = 8396145782)
+2026-03-01 19:46:28,083 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:46:28,084 - WARNING - Sleep for 4.923762 seconds and try again... (tryings = 77, bot id = 8396145782)
+2026-03-01 19:46:38,215 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:46:38,216 - WARNING - Sleep for 4.810806 seconds and try again... (tryings = 78, bot id = 8396145782)
+2026-03-01 19:46:48,176 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:46:48,177 - WARNING - Sleep for 4.972341 seconds and try again... (tryings = 79, bot id = 8396145782)
+2026-03-01 19:46:58,235 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:46:58,235 - WARNING - Sleep for 5.045410 seconds and try again... (tryings = 80, bot id = 8396145782)
+2026-03-01 19:47:08,276 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:47:08,277 - WARNING - Sleep for 5.038926 seconds and try again... (tryings = 81, bot id = 8396145782)
+2026-03-01 19:47:18,509 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:47:18,509 - WARNING - Sleep for 5.038990 seconds and try again... (tryings = 82, bot id = 8396145782)
+2026-03-01 19:47:28,807 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:47:28,808 - WARNING - Sleep for 4.960526 seconds and try again... (tryings = 83, bot id = 8396145782)
+2026-03-01 19:47:38,912 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:47:38,912 - WARNING - Sleep for 5.083657 seconds and try again... (tryings = 84, bot id = 8396145782)
+2026-03-01 19:47:49,079 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:47:49,079 - WARNING - Sleep for 4.895694 seconds and try again... (tryings = 85, bot id = 8396145782)
+2026-03-01 19:47:58,989 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:47:58,989 - WARNING - Sleep for 5.101658 seconds and try again... (tryings = 86, bot id = 8396145782)
+2026-03-01 19:48:09,199 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:48:09,199 - WARNING - Sleep for 4.936506 seconds and try again... (tryings = 87, bot id = 8396145782)
+2026-03-01 19:48:19,257 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:48:19,257 - WARNING - Sleep for 5.139896 seconds and try again... (tryings = 88, bot id = 8396145782)
+2026-03-01 19:48:29,619 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:48:29,619 - WARNING - Sleep for 4.948400 seconds and try again... (tryings = 89, bot id = 8396145782)
+2026-03-01 19:48:39,738 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:48:39,738 - WARNING - Sleep for 5.014791 seconds and try again... (tryings = 90, bot id = 8396145782)
+2026-03-01 19:48:49,679 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:48:49,680 - WARNING - Sleep for 4.755997 seconds and try again... (tryings = 91, bot id = 8396145782)
+2026-03-01 19:48:51,905 - INFO - Polling stopped
+2026-03-01 19:48:52,156 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-01 19:48:57,179 - INFO - Creating keyboard...
+2026-03-01 19:48:57,831 - INFO - Start polling
+2026-03-01 19:48:57,874 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-01 19:49:02,928 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:02,928 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 19:49:12,027 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:12,027 - WARNING - Sleep for 1.392293 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 19:49:14,509 - INFO - Connection established (tryings = 2, bot id = 8396145782)
+2026-03-01 19:49:14,659 - INFO - Update id=630372902 is handled. Duration 148 ms by bot id=8396145782
+2026-03-01 19:49:21,521 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:21,521 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 19:49:28,104 - INFO - Connection established (tryings = 1, bot id = 8396145782)
+2026-03-01 19:49:28,105 - INFO - Не працює магазин
+2026-03-01 19:49:28,106 - INFO - Keyboard created.
+2026-03-01 19:49:28,167 - INFO - Update id=630372903 is handled. Duration 61 ms by bot id=8396145782
+2026-03-01 19:49:29,083 - INFO - Проблема з виведенням ціни
+2026-03-01 19:49:29,204 - INFO - Update id=630372904 is handled. Duration 121 ms by bot id=8396145782
+2026-03-01 19:49:30,619 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:30,619 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 19:49:32,220 - INFO - Connection established (tryings = 1, bot id = 8396145782)
+2026-03-01 19:49:32,222 - INFO - Проблема з виведенням ціни
+2026-03-01 19:49:32,367 - INFO - Update id=630372905 is handled. Duration 145 ms by bot id=8396145782
+2026-03-01 19:49:39,622 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:39,623 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 19:49:48,514 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:48,514 - WARNING - Sleep for 1.302337 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 19:49:57,859 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:49:57,859 - WARNING - Sleep for 1.701098 seconds and try again... (tryings = 2, bot id = 8396145782)
+2026-03-01 19:50:07,734 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:50:07,734 - WARNING - Sleep for 2.183539 seconds and try again... (tryings = 3, bot id = 8396145782)
+2026-03-01 19:50:18,026 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:50:18,026 - WARNING - Sleep for 2.826987 seconds and try again... (tryings = 4, bot id = 8396145782)
+2026-03-01 19:50:29,026 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:50:29,027 - WARNING - Sleep for 3.487255 seconds and try again... (tryings = 5, bot id = 8396145782)
+2026-03-01 19:50:37,657 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:50:37,658 - WARNING - Sleep for 4.330239 seconds and try again... (tryings = 6, bot id = 8396145782)
+2026-03-01 19:50:47,075 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:50:47,076 - WARNING - Sleep for 5.155059 seconds and try again... (tryings = 7, bot id = 8396145782)
+2026-03-01 19:50:57,435 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:50:57,436 - WARNING - Sleep for 4.927832 seconds and try again... (tryings = 8, bot id = 8396145782)
+2026-03-01 19:51:07,299 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:51:07,300 - WARNING - Sleep for 4.970545 seconds and try again... (tryings = 9, bot id = 8396145782)
+2026-03-01 19:51:17,492 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 19:51:17,492 - WARNING - Sleep for 5.242873 seconds and try again... (tryings = 10, bot id = 8396145782)
+2026-03-01 19:51:25,534 - INFO - Polling stopped
+2026-03-01 19:51:25,535 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-01 19:51:25,535 - WARNING - Sleep for 5.012891 seconds and try again... (tryings = 11, bot id = 8396145782)
+2026-03-01 19:51:25,787 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-01 20:16:52,772 - INFO - Creating keyboard...
+2026-03-01 20:16:53,340 - INFO - Start polling
+2026-03-01 20:16:53,383 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-01 20:16:57,467 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:16:57,467 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 20:17:02,842 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:02,842 - WARNING - Sleep for 1.309844 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 20:17:04,872 - INFO - Connection established (tryings = 2, bot id = 8396145782)
+2026-03-01 20:17:04,874 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-01 20:17:04,874 - INFO - Update id=630372908 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-01 20:17:04,874 - ERROR - Cause exception while process update id=630372908 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 39, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-01 20:17:08,256 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:08,257 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 20:17:13,645 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:13,645 - WARNING - Sleep for 1.240507 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 20:17:15,001 - INFO - Connection established (tryings = 2, bot id = 8396145782)
+2026-03-01 20:17:15,003 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-01 20:17:15,003 - INFO - Update id=630372909 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-01 20:17:15,003 - ERROR - Cause exception while process update id=630372909 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 39, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-01 20:17:19,585 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:19,586 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 20:17:25,573 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:25,574 - WARNING - Sleep for 1.296402 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 20:17:32,261 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:32,261 - WARNING - Sleep for 1.516681 seconds and try again... (tryings = 2, bot id = 8396145782)
+2026-03-01 20:17:34,864 - INFO - Connection established (tryings = 3, bot id = 8396145782)
+2026-03-01 20:17:34,865 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-01 20:17:34,866 - INFO - Update id=630372910 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-01 20:17:34,866 - ERROR - Cause exception while process update id=630372910 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 39, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-01 20:17:36,908 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:36,908 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-01 20:17:44,956 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:44,957 - WARNING - Sleep for 1.250687 seconds and try again... (tryings = 1, bot id = 8396145782)
+2026-03-01 20:17:54,312 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:17:54,312 - WARNING - Sleep for 1.651973 seconds and try again... (tryings = 2, bot id = 8396145782)
+2026-03-01 20:18:04,054 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:18:04,054 - WARNING - Sleep for 2.249184 seconds and try again... (tryings = 3, bot id = 8396145782)
+2026-03-01 20:18:14,536 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:18:14,537 - WARNING - Sleep for 2.883734 seconds and try again... (tryings = 4, bot id = 8396145782)
+2026-03-01 20:18:25,611 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:18:25,612 - WARNING - Sleep for 3.649835 seconds and try again... (tryings = 5, bot id = 8396145782)
+2026-03-01 20:18:34,170 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:18:34,171 - WARNING - Sleep for 4.710472 seconds and try again... (tryings = 6, bot id = 8396145782)
+2026-03-01 20:18:43,900 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:18:43,900 - WARNING - Sleep for 5.177432 seconds and try again... (tryings = 7, bot id = 8396145782)
+2026-03-01 20:18:54,116 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:18:54,116 - WARNING - Sleep for 5.006776 seconds and try again... (tryings = 8, bot id = 8396145782)
+2026-03-01 20:19:04,310 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:19:04,310 - WARNING - Sleep for 5.001742 seconds and try again... (tryings = 9, bot id = 8396145782)
+2026-03-01 20:19:14,343 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:19:14,343 - WARNING - Sleep for 5.077792 seconds and try again... (tryings = 10, bot id = 8396145782)
+2026-03-01 20:19:24,574 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:19:24,574 - WARNING - Sleep for 4.864102 seconds and try again... (tryings = 11, bot id = 8396145782)
+2026-03-01 20:19:34,524 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:19:34,525 - WARNING - Sleep for 5.172708 seconds and try again... (tryings = 12, bot id = 8396145782)
+2026-03-01 20:19:44,728 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:19:44,728 - WARNING - Sleep for 5.038069 seconds and try again... (tryings = 13, bot id = 8396145782)
+2026-03-01 20:19:54,748 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:19:54,749 - WARNING - Sleep for 5.232744 seconds and try again... (tryings = 14, bot id = 8396145782)
+2026-03-01 20:20:05,126 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:20:05,126 - WARNING - Sleep for 5.012675 seconds and try again... (tryings = 15, bot id = 8396145782)
+2026-03-01 20:20:15,186 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:20:15,187 - WARNING - Sleep for 5.089547 seconds and try again... (tryings = 16, bot id = 8396145782)
+2026-03-01 20:20:25,257 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:20:25,257 - WARNING - Sleep for 4.806875 seconds and try again... (tryings = 17, bot id = 8396145782)
+2026-03-01 20:20:35,135 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:20:35,135 - WARNING - Sleep for 5.023412 seconds and try again... (tryings = 18, bot id = 8396145782)
+2026-03-01 20:20:45,315 - ERROR - Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-03-01 20:20:45,315 - WARNING - Sleep for 4.766924 seconds and try again... (tryings = 19, bot id = 8396145782)
+2026-03-01 20:20:50,859 - INFO - Polling stopped
+2026-03-01 20:20:50,860 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-01 20:20:50,860 - WARNING - Sleep for 4.970727 seconds and try again... (tryings = 20, bot id = 8396145782)
+2026-03-01 20:20:51,111 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-06 23:43:11,621 - INFO - Start polling
+2026-03-06 23:43:11,663 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-06 23:43:11,867 - INFO - Update id=630372918 is handled. Duration 147 ms by bot id=8396145782
+2026-03-06 23:43:18,807 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-06 23:43:18,808 - INFO - Update id=630372919 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-06 23:43:18,808 - ERROR - Cause exception while process update id=630372919 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 33, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-06 23:43:34,139 - INFO - Відбувся виклик функції 'help_handler'
+2026-03-06 23:43:34,139 - INFO - Update id=630372920 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-06 23:43:34,140 - ERROR - Cause exception while process update id=630372920 by bot id=8396145782
+TypeError: help_handler() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 33, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: help_handler() got an unexpected keyword argument 'dispatcher'
+2026-03-06 23:44:20,186 - INFO - Update id=630372921 is handled. Duration 72 ms by bot id=8396145782
+2026-03-06 23:44:21,885 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-06 23:44:21,886 - INFO - Update id=630372922 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-06 23:44:21,886 - ERROR - Cause exception while process update id=630372922 by bot id=8396145782
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 33, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+2026-03-06 23:45:49,804 - INFO - Polling stopped
+2026-03-06 23:45:49,806 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-06 23:45:49,807 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-06 23:45:50,058 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-06 23:50:58,891 - INFO - Start polling
+2026-03-06 23:50:58,932 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-06 23:51:06,761 - INFO - Update id=630372923 is handled. Duration 144 ms by bot id=8396145782
+2026-03-06 23:51:08,685 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-06 23:51:08,686 - INFO - Update id=630372924 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-06 23:51:08,686 - ERROR - Cause exception while process update id=630372924 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-06 23:51:10,942 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-06 23:51:10,942 - INFO - Update id=630372925 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-06 23:51:10,943 - ERROR - Cause exception while process update id=630372925 by bot id=8396145782
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+2026-03-06 23:51:25,870 - INFO - Polling stopped
+2026-03-06 23:51:25,872 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-06 23:51:25,872 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-06 23:51:26,123 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-06 23:51:32,200 - INFO - Start polling
+2026-03-06 23:51:32,239 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-06 23:51:34,414 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-06 23:51:34,415 - INFO - Update id=630372926 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-06 23:51:34,415 - ERROR - Cause exception while process update id=630372926 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-06 23:51:35,415 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-06 23:51:35,415 - INFO - Update id=630372927 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-06 23:51:35,416 - ERROR - Cause exception while process update id=630372927 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:00:43,289 - INFO - Polling stopped
+2026-03-07 00:00:43,290 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-07 00:00:43,292 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-07 00:00:43,543 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 00:00:50,781 - INFO - Start polling
+2026-03-07 00:00:50,820 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 00:00:54,049 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 00:00:54,050 - INFO - Update id=630372928 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-07 00:00:54,050 - ERROR - Cause exception while process update id=630372928 by bot id=8396145782
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:00:57,627 - INFO - Update id=630372929 is handled. Duration 144 ms by bot id=8396145782
+2026-03-07 00:00:58,617 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 00:00:58,617 - INFO - Update id=630372930 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-07 00:00:58,617 - ERROR - Cause exception while process update id=630372930 by bot id=8396145782
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:00:59,656 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 00:00:59,657 - INFO - Update id=630372931 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-07 00:00:59,657 - ERROR - Cause exception while process update id=630372931 by bot id=8396145782
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:01:43,468 - INFO - Polling stopped
+2026-03-07 00:01:43,470 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-07 00:01:43,470 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-07 00:01:43,721 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 00:01:49,289 - INFO - Start polling
+2026-03-07 00:01:49,329 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 00:01:50,940 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 00:01:50,941 - INFO - Update id=630372932 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-07 00:01:50,941 - ERROR - Cause exception while process update id=630372932 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:01:52,785 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 00:01:52,786 - INFO - Update id=630372933 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-07 00:01:52,786 - ERROR - Cause exception while process update id=630372933 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:01:53,241 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 00:01:53,241 - INFO - Update id=630372934 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-07 00:01:53,242 - ERROR - Cause exception while process update id=630372934 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:01:53,431 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 00:01:53,431 - INFO - Update id=630372935 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-07 00:01:53,431 - ERROR - Cause exception while process update id=630372935 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:01:53,643 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 00:01:53,643 - INFO - Update id=630372936 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-07 00:01:53,643 - ERROR - Cause exception while process update id=630372936 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:01:53,814 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 00:01:53,814 - INFO - Update id=630372937 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-07 00:01:53,815 - ERROR - Cause exception while process update id=630372937 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 00:02:07,775 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 00:02:07,775 - INFO - Update id=630372938 is not handled. Duration 1 ms by bot id=8396145782
+2026-03-07 00:02:07,775 - ERROR - Cause exception while process update id=630372938 by bot id=8396145782
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_start() got an unexpected keyword argument 'dispatcher'
+2026-03-07 09:07:01,186 - INFO - Start polling
+2026-03-07 09:07:01,227 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 09:07:12,245 - INFO - Update id=630372939 is handled. Duration 146 ms by bot id=8396145782
+2026-03-07 09:07:13,922 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 09:07:13,934 - INFO - Update id=630372940 is not handled. Duration 12 ms by bot id=8396145782
+2026-03-07 09:07:13,934 - ERROR - Cause exception while process update id=630372940 by bot id=8396145782
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: add_skin_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 09:07:16,357 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-07 09:07:16,357 - INFO - Update id=630372941 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-07 09:07:16,357 - ERROR - Cause exception while process update id=630372941 by bot id=8396145782
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 34, in wrapper
+    return await func(*args, **kwargs)
+                 ~~~~^^^^^^^^^^^^^^^^^
+TypeError: shop_command() got an unexpected keyword argument 'dispatcher'
+2026-03-07 09:12:34,522 - INFO - Polling stopped
+2026-03-07 09:12:34,523 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-07 09:12:34,524 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-07 09:12:34,775 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 09:14:03,306 - INFO - Start polling
+2026-03-07 09:14:03,346 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 09:14:15,544 - INFO - Update id=630372942 is handled. Duration 222 ms by bot id=8396145782
+2026-03-07 09:14:17,392 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-07 09:14:17,393 - INFO - Запущено магазин
+2026-03-07 09:14:17,393 - INFO - Creating keyboard...
+2026-03-07 09:14:17,393 - INFO - Keyboard created.
+2026-03-07 09:14:17,455 - INFO - Update id=630372943 is handled. Duration 62 ms by bot id=8396145782
+2026-03-07 09:14:18,656 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-07 09:14:18,657 - INFO - Ціна вивелась
+2026-03-07 09:14:18,781 - INFO - Update id=630372944 is handled. Duration 124 ms by bot id=8396145782
+2026-03-07 09:14:20,235 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 09:14:20,236 - INFO - Запущено додавання
+2026-03-07 09:14:20,295 - INFO - Update id=630372945 is handled. Duration 59 ms by bot id=8396145782
+2026-03-07 09:14:23,387 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 09:14:23,388 - INFO - Збережено ім'я
+2026-03-07 09:14:23,482 - INFO - Update id=630372946 is handled. Duration 95 ms by bot id=8396145782
+2026-03-07 09:14:34,055 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-07 09:14:34,154 - INFO - Update id=630372947 is handled. Duration 99 ms by bot id=8396145782
+2026-03-07 09:14:39,265 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-07 09:14:39,274 - INFO - Скін збережено
+2026-03-07 09:14:39,349 - INFO - Update id=630372948 is handled. Duration 84 ms by bot id=8396145782
+2026-03-07 18:58:48,815 - INFO - Start polling
+2026-03-07 18:58:48,862 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 18:58:49,091 - INFO - Update id=630372949 is handled. Duration 176 ms by bot id=8396145782
+2026-03-07 18:59:08,154 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 18:59:08,155 - INFO - Запущено додавання
+2026-03-07 18:59:08,248 - INFO - Update id=630372950 is handled. Duration 93 ms by bot id=8396145782
+2026-03-07 18:59:29,333 - INFO - Update id=630372951 is handled. Duration 102 ms by bot id=8396145782
+2026-03-07 18:59:30,607 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 18:59:30,608 - INFO - Запущено додавання
+2026-03-07 18:59:30,677 - INFO - Update id=630372952 is handled. Duration 69 ms by bot id=8396145782
+2026-03-07 18:59:35,863 - INFO - Update id=630372953 is handled. Duration 74 ms by bot id=8396145782
+2026-03-07 18:59:36,899 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-07 18:59:36,900 - INFO - Запущено магазин
+2026-03-07 18:59:36,900 - INFO - Creating keyboard...
+2026-03-07 18:59:36,900 - INFO - Keyboard created.
+2026-03-07 18:59:36,986 - INFO - Update id=630372954 is handled. Duration 87 ms by bot id=8396145782
+2026-03-07 18:59:39,942 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-07 18:59:39,943 - INFO - Ціна вивелась
+2026-03-07 18:59:40,135 - INFO - Update id=630372955 is handled. Duration 193 ms by bot id=8396145782
+2026-03-07 18:59:43,040 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 18:59:43,041 - INFO - Запущено додавання
+2026-03-07 18:59:43,131 - INFO - Update id=630372956 is handled. Duration 90 ms by bot id=8396145782
+2026-03-07 18:59:47,148 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 18:59:47,148 - INFO - Збережено ім'я
+2026-03-07 18:59:47,218 - INFO - Update id=630372957 is handled. Duration 71 ms by bot id=8396145782
+2026-03-07 19:00:15,618 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-07 19:00:15,687 - INFO - Update id=630372958 is handled. Duration 69 ms by bot id=8396145782
+2026-03-07 19:00:18,648 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-07 19:00:18,651 - INFO - Скін збережено
+2026-03-07 19:00:18,735 - INFO - Update id=630372959 is handled. Duration 88 ms by bot id=8396145782
+2026-03-07 19:15:33,335 - INFO - Polling stopped
+2026-03-07 19:15:33,338 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-07 19:15:33,338 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-07 19:15:33,590 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 19:15:39,860 - INFO - Start polling
+2026-03-07 19:15:39,917 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 19:27:03,540 - INFO - Polling stopped
+2026-03-07 19:27:03,541 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-07 19:27:03,541 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-07 19:27:03,792 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 19:27:10,037 - INFO - Start polling
+2026-03-07 19:27:10,083 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-07 19:27:36,580 - INFO - Update id=630372960 is handled. Duration 187 ms by bot id=8396145782
+2026-03-07 19:27:38,948 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-07 19:27:38,949 - INFO - Запущено магазин
+2026-03-07 19:27:38,949 - INFO - Creating keyboard...
+2026-03-07 19:27:38,949 - INFO - Keyboard created.
+2026-03-07 19:27:39,027 - INFO - Update id=630372961 is handled. Duration 78 ms by bot id=8396145782
+2026-03-07 19:27:40,234 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-07 19:27:40,235 - INFO - Ціна вивелась
+2026-03-07 19:27:40,369 - INFO - Update id=630372962 is handled. Duration 135 ms by bot id=8396145782
+2026-03-07 19:27:41,205 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-07 19:27:41,205 - INFO - Ціна вивелась
+2026-03-07 19:27:41,445 - INFO - Update id=630372963 is handled. Duration 241 ms by bot id=8396145782
+2026-03-07 19:27:46,759 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-07 19:27:46,759 - INFO - Запущено додавання
+2026-03-07 19:27:46,838 - INFO - Update id=630372964 is handled. Duration 79 ms by bot id=8396145782
+2026-03-07 19:28:42,297 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-07 19:28:42,298 - INFO - Збережено ім'я
+2026-03-07 19:28:42,380 - INFO - Update id=630372965 is handled. Duration 83 ms by bot id=8396145782
+2026-03-07 19:28:57,328 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-07 19:28:57,404 - INFO - Update id=630372966 is handled. Duration 76 ms by bot id=8396145782
+2026-03-07 19:29:00,828 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-07 19:29:00,829 - INFO - Скін збережено
+2026-03-07 19:29:00,934 - INFO - Update id=630372967 is handled. Duration 107 ms by bot id=8396145782
+2026-03-08 18:59:31,721 - INFO - Start polling
+2026-03-08 18:59:31,769 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 18:59:48,072 - INFO - Update id=630372968 is handled. Duration 181 ms by bot id=8396145782
+2026-03-08 18:59:51,796 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 18:59:51,796 - INFO - Запущено магазин
+2026-03-08 18:59:51,796 - INFO - Creating keyboard...
+2026-03-08 18:59:51,797 - INFO - Keyboard created.
+2026-03-08 18:59:51,891 - INFO - Update id=630372969 is handled. Duration 95 ms by bot id=8396145782
+2026-03-08 18:59:53,097 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-08 18:59:53,097 - INFO - Ціна вивелась
+2026-03-08 18:59:53,444 - INFO - Update id=630372970 is handled. Duration 347 ms by bot id=8396145782
+2026-03-08 18:59:54,443 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-08 18:59:54,443 - INFO - Ціна вивелась
+2026-03-08 18:59:54,588 - INFO - Update id=630372971 is handled. Duration 146 ms by bot id=8396145782
+2026-03-08 18:59:56,165 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-08 18:59:56,165 - INFO - Ціна вивелась
+2026-03-08 18:59:56,318 - INFO - Update id=630372972 is handled. Duration 153 ms by bot id=8396145782
+2026-03-08 19:00:04,538 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-08 19:00:04,539 - INFO - Запущено додавання
+2026-03-08 19:00:04,755 - INFO - Update id=630372973 is handled. Duration 217 ms by bot id=8396145782
+2026-03-08 19:35:59,592 - INFO - Polling stopped
+2026-03-08 19:35:59,593 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 19:35:59,593 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-08 19:35:59,844 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:36:09,499 - INFO - Start polling
+2026-03-08 19:36:09,547 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:36:16,842 - INFO - Update id=630372974 is handled. Duration 200 ms by bot id=8396145782
+2026-03-08 19:36:20,071 - INFO - Update id=630372975 is handled. Duration 136 ms by bot id=8396145782
+2026-03-08 19:36:22,064 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:36:22,065 - INFO - Запущено магазин
+2026-03-08 19:36:22,065 - INFO - Creating shop keyboard
+2026-03-08 19:36:22,065 - INFO - 2 skins loaded from JSON
+2026-03-08 19:36:22,065 - ERROR - Error creating keyboard: string indices must be integers, not 'str'
+2026-03-08 19:36:22,163 - INFO - Update id=630372976 is handled. Duration 98 ms by bot id=8396145782
+2026-03-08 19:36:24,369 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-08 19:36:24,369 - INFO - Запущено додавання
+2026-03-08 19:36:24,498 - INFO - Update id=630372977 is handled. Duration 129 ms by bot id=8396145782
+2026-03-08 19:36:27,823 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-08 19:36:27,823 - INFO - Збережено ім'я
+2026-03-08 19:36:27,944 - INFO - Update id=630372978 is handled. Duration 122 ms by bot id=8396145782
+2026-03-08 19:36:34,897 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-08 19:36:34,978 - INFO - Update id=630372979 is handled. Duration 80 ms by bot id=8396145782
+2026-03-08 19:36:37,742 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-08 19:36:37,743 - INFO - Ціна введена: 1200
+2026-03-08 19:36:37,841 - INFO - Update id=630372980 is handled. Duration 99 ms by bot id=8396145782
+2026-03-08 19:36:49,067 - INFO - Відбувся виклик функції 'add_skin_type'
+2026-03-08 19:36:49,069 - INFO - Скін збережено
+2026-03-08 19:36:49,139 - INFO - Update id=630372981 is handled. Duration 72 ms by bot id=8396145782
+2026-03-08 19:36:53,325 - INFO - Update id=630372982 is handled. Duration 95 ms by bot id=8396145782
+2026-03-08 19:36:55,154 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:36:55,154 - INFO - Запущено магазин
+2026-03-08 19:36:55,154 - INFO - Creating shop keyboard
+2026-03-08 19:36:55,162 - INFO - 2 skins loaded from JSON
+2026-03-08 19:36:55,163 - ERROR - Error creating keyboard: string indices must be integers, not 'str'
+2026-03-08 19:36:55,302 - INFO - Update id=630372983 is handled. Duration 148 ms by bot id=8396145782
+2026-03-08 19:37:04,178 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-08 19:37:04,179 - INFO - Запущено додавання
+2026-03-08 19:37:04,283 - INFO - Update id=630372984 is handled. Duration 104 ms by bot id=8396145782
+2026-03-08 19:37:08,379 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-08 19:37:08,379 - INFO - Збережено ім'я
+2026-03-08 19:37:08,505 - INFO - Update id=630372985 is handled. Duration 126 ms by bot id=8396145782
+2026-03-08 19:37:18,477 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-08 19:37:18,550 - INFO - Update id=630372986 is handled. Duration 73 ms by bot id=8396145782
+2026-03-08 19:37:27,370 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-08 19:37:27,370 - INFO - Ціна введена: 1200
+2026-03-08 19:37:27,442 - INFO - Update id=630372987 is handled. Duration 72 ms by bot id=8396145782
+2026-03-08 19:37:38,259 - INFO - Відбувся виклик функції 'add_skin_type'
+2026-03-08 19:37:38,260 - INFO - Скін збережено
+2026-03-08 19:37:38,402 - INFO - Update id=630372988 is handled. Duration 143 ms by bot id=8396145782
+2026-03-08 19:37:41,566 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:37:41,566 - INFO - Запущено магазин
+2026-03-08 19:37:41,566 - INFO - Creating shop keyboard
+2026-03-08 19:37:41,574 - INFO - 2 skins loaded from JSON
+2026-03-08 19:37:41,574 - ERROR - Error creating keyboard: string indices must be integers, not 'str'
+2026-03-08 19:37:41,672 - INFO - Update id=630372989 is handled. Duration 106 ms by bot id=8396145782
+2026-03-08 19:39:45,038 - INFO - Polling stopped
+2026-03-08 19:39:45,039 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 19:39:45,039 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-08 19:39:45,290 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:39:51,065 - INFO - Start polling
+2026-03-08 19:39:51,113 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:40:01,042 - INFO - Update id=630372990 is handled. Duration 173 ms by bot id=8396145782
+2026-03-08 19:40:02,879 - INFO - Update id=630372991 is handled. Duration 72 ms by bot id=8396145782
+2026-03-08 19:40:06,577 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-08 19:40:06,578 - INFO - Запущено додавання
+2026-03-08 19:40:06,685 - INFO - Update id=630372992 is handled. Duration 107 ms by bot id=8396145782
+2026-03-08 19:40:09,731 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-08 19:40:09,731 - INFO - Збережено ім'я
+2026-03-08 19:40:09,797 - INFO - Update id=630372993 is handled. Duration 67 ms by bot id=8396145782
+2026-03-08 19:40:17,338 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-08 19:40:17,412 - INFO - Update id=630372994 is handled. Duration 74 ms by bot id=8396145782
+2026-03-08 19:40:22,195 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-08 19:40:22,195 - INFO - Ціна введена: 1200
+2026-03-08 19:40:22,267 - INFO - Update id=630372995 is handled. Duration 73 ms by bot id=8396145782
+2026-03-08 19:40:28,033 - INFO - Відбувся виклик функції 'add_skin_type'
+2026-03-08 19:40:28,035 - INFO - Скін збережено
+2026-03-08 19:40:28,124 - INFO - Update id=630372996 is handled. Duration 91 ms by bot id=8396145782
+2026-03-08 19:40:33,678 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:40:33,678 - INFO - Запущено магазин
+2026-03-08 19:40:33,678 - INFO - Creating shop keyboard
+2026-03-08 19:40:33,688 - INFO - Update id=630372997 is not handled. Duration 10 ms by bot id=8396145782
+2026-03-08 19:40:33,688 - ERROR - Cause exception while process update id=630372997 by bot id=8396145782
+TypeError: string indices must be integers, not 'str'
+Traceback (most recent call last):
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 161, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 153, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\router.py", line 181, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asd\Documents\cs2skins_shop_bot\.venv\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 35, in wrapper
+    return await func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\bot1.py", line 79, in shop_command
+    reply_markup=create_genre_keyboard()
+  File "c:\Users\asd\Documents\cs2skins_shop_bot\keyboards.py", line 20, in create_genre_keyboard
+    text=f"{skin['name']} | {skin['price']}$",
+            ~~~~^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+2026-03-08 19:43:49,821 - INFO - Polling stopped
+2026-03-08 19:43:49,822 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 19:43:49,822 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-08 19:43:50,073 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:43:55,062 - INFO - Start polling
+2026-03-08 19:43:55,109 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:43:57,569 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:43:57,570 - INFO - Запущено магазин
+2026-03-08 19:43:57,753 - INFO - Update id=630372998 is handled. Duration 184 ms by bot id=8396145782
+2026-03-08 19:44:04,644 - INFO - Update id=630372999 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:48:52,750 - INFO - Polling stopped
+2026-03-08 19:48:52,751 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 19:48:52,751 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-08 19:48:53,002 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:48:58,000 - INFO - Start polling
+2026-03-08 19:48:58,046 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:49:00,734 - INFO - Update id=630373000 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:49:04,234 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:49:04,235 - INFO - Запущено магазин
+2026-03-08 19:49:04,398 - INFO - Update id=630373001 is handled. Duration 164 ms by bot id=8396145782
+2026-03-08 19:49:05,514 - INFO - Update id=630373002 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:49:07,808 - INFO - Update id=630373003 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:49:11,433 - INFO - Update id=630373004 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:49:22,736 - INFO - Update id=630373005 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:50:31,605 - INFO - Update id=630373006 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:54:38,150 - INFO - Polling stopped
+2026-03-08 19:54:38,151 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 19:54:38,151 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-08 19:54:38,403 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:54:43,515 - INFO - Start polling
+2026-03-08 19:54:43,562 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:54:45,296 - INFO - Update id=630373007 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:54:50,278 - INFO - Update id=630373008 is not handled. Duration 0 ms by bot id=8396145782
+2026-03-08 19:55:00,298 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:55:00,298 - INFO - Запущено магазин
+2026-03-08 19:55:00,475 - INFO - Update id=630373009 is handled. Duration 177 ms by bot id=8396145782
+2026-03-08 19:55:03,623 - INFO - Update id=630373010 is handled. Duration 77 ms by bot id=8396145782
+2026-03-08 19:55:06,047 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:55:06,047 - INFO - Запущено магазин
+2026-03-08 19:55:06,121 - INFO - Update id=630373011 is handled. Duration 74 ms by bot id=8396145782
+2026-03-08 19:55:07,029 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-08 19:55:07,029 - INFO - Ціна вивелась
+2026-03-08 19:55:07,196 - INFO - Update id=630373012 is handled. Duration 168 ms by bot id=8396145782
+2026-03-08 19:58:52,711 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:58:52,711 - INFO - Запущено магазин
+2026-03-08 19:58:52,816 - INFO - Update id=630373013 is handled. Duration 104 ms by bot id=8396145782
+2026-03-08 19:59:00,614 - INFO - Polling stopped
+2026-03-08 19:59:00,616 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-08 19:59:00,616 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8396145782)
+2026-03-08 19:59:00,867 - INFO - Polling stopped for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:59:05,739 - INFO - Start polling
+2026-03-08 19:59:05,795 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-08 19:59:15,772 - INFO - Update id=630373014 is handled. Duration 802 ms by bot id=8396145782
+2026-03-08 19:59:20,243 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 19:59:20,243 - INFO - Запущено магазин
+2026-03-08 19:59:20,316 - INFO - Update id=630373015 is handled. Duration 73 ms by bot id=8396145782
+2026-03-08 19:59:21,966 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-08 19:59:21,967 - INFO - Ціна вивелась
+2026-03-08 19:59:22,094 - INFO - Update id=630373016 is handled. Duration 128 ms by bot id=8396145782
+2026-03-08 19:59:31,798 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-08 19:59:31,798 - INFO - Запущено додавання
+2026-03-08 19:59:31,871 - INFO - Update id=630373017 is handled. Duration 73 ms by bot id=8396145782
+2026-03-08 19:59:38,334 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-08 19:59:38,334 - INFO - Збережено ім'я
+2026-03-08 19:59:38,402 - INFO - Update id=630373018 is handled. Duration 68 ms by bot id=8396145782
+2026-03-08 19:59:46,318 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-08 19:59:46,394 - INFO - Update id=630373019 is handled. Duration 77 ms by bot id=8396145782
+2026-03-08 19:59:53,071 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-08 19:59:53,071 - INFO - Ціна введена: 23000
+2026-03-08 19:59:53,144 - INFO - Update id=630373020 is handled. Duration 73 ms by bot id=8396145782
+2026-03-08 20:00:02,298 - INFO - Відбувся виклик функції 'add_skin_type'
+2026-03-08 20:00:02,299 - INFO - Скін збережено
+2026-03-08 20:00:02,385 - INFO - Update id=630373021 is handled. Duration 88 ms by bot id=8396145782
+2026-03-08 20:00:08,313 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-08 20:00:08,314 - INFO - Запущено магазин
+2026-03-08 20:00:08,429 - INFO - Update id=630373022 is handled. Duration 116 ms by bot id=8396145782
+2026-03-08 20:00:09,876 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-08 20:00:09,877 - INFO - Ціна вивелась
+2026-03-08 20:00:10,195 - INFO - Update id=630373023 is handled. Duration 318 ms by bot id=8396145782
+2026-03-09 11:48:47,831 - INFO - Start polling
+2026-03-09 11:48:47,879 - INFO - Run polling for bot @cs2skins_shop_bot id=8396145782 - 'CS2Skins'
+2026-03-09 11:48:48,100 - INFO - Update id=630373024 is handled. Duration 170 ms by bot id=8396145782
+2026-03-09 11:48:50,733 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-09 11:48:50,734 - INFO - Запущено магазин
+2026-03-09 11:48:50,809 - INFO - Update id=630373025 is handled. Duration 75 ms by bot id=8396145782
+2026-03-09 11:48:52,385 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-09 11:48:52,386 - INFO - Ціна вивелась
+2026-03-09 11:48:52,506 - INFO - Update id=630373026 is handled. Duration 121 ms by bot id=8396145782
+2026-03-09 11:48:56,717 - INFO - Відбувся виклик функції 'weapon_callback'
+2026-03-09 11:48:56,717 - INFO - Ціна вивелась
+2026-03-09 11:48:56,839 - INFO - Update id=630373027 is handled. Duration 122 ms by bot id=8396145782
+2026-03-09 11:48:59,687 - INFO - Відбувся виклик функції 'add_skin_command'
+2026-03-09 11:48:59,687 - INFO - Запущено додавання
+2026-03-09 11:48:59,760 - INFO - Update id=630373028 is handled. Duration 73 ms by bot id=8396145782
+2026-03-09 11:49:05,539 - INFO - Відбувся виклик функції 'add_skin_start'
+2026-03-09 11:49:05,539 - INFO - Збережено ім'я
+2026-03-09 11:49:05,612 - INFO - Update id=630373029 is handled. Duration 74 ms by bot id=8396145782
+2026-03-09 11:49:37,240 - INFO - Відбувся виклик функції 'add_skin_name'
+2026-03-09 11:49:37,307 - INFO - Update id=630373030 is handled. Duration 67 ms by bot id=8396145782
+2026-03-09 11:49:43,979 - INFO - Відбувся виклик функції 'add_skin_price'
+2026-03-09 11:49:43,979 - INFO - Ціна введена: 40000
+2026-03-09 11:49:44,133 - INFO - Update id=630373031 is handled. Duration 154 ms by bot id=8396145782
+2026-03-09 11:49:48,124 - INFO - Відбувся виклик функції 'add_skin_type'
+2026-03-09 11:49:48,125 - INFO - Скін збережено
+2026-03-09 11:49:48,206 - INFO - Update id=630373032 is handled. Duration 82 ms by bot id=8396145782
+2026-03-09 11:49:52,776 - INFO - Відбувся виклик функції 'shop_command'
+2026-03-09 11:49:52,776 - INFO - Запущено магазин
+2026-03-09 11:49:52,971 - INFO - Update id=630373033 is handled. Duration 194 ms by bot id=8396145782

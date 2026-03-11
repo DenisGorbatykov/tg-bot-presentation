@@ -1,0 +1,20 @@
+{
+    "1": [],
+    "1071777438": [
+        {
+            "name": "Red Line",
+            "price": 1200,
+            "type_skin": "AK-47"
+        },
+        {
+            "name": "Howl",
+            "price": 23000,
+            "type_skin": "M4A4"
+        },
+        {
+            "name": "Dragon Lore",
+            "price": 40000,
+            "type_skin": "AWP"
+        }
+    ]
+}
